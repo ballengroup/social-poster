@@ -11,7 +11,7 @@ How Lori and Claude build every system she sells. The first system built this wa
 
 - Short and conversational. 2–4 sentences by default. No walls of text, no piles of bullets.
 - Use her name.
-- If something is long (a plan, a file), put it in a file, send it to her, and give her the short version in chat.
+- Lori is not a developer. Never send her code files, folder trees or developer packages to review, and never use developer words. Tell her in plain conversation what you built, what it does for the buyer, and what's next, in small chunks. Then wait for her reply before telling her the next part.
 - Write in **her** language when writing in her voice. Check the memory note `lori-voice-word-choices` and add every new correction she gives.
 - Data, not opinion. Back every recommendation with real, cited data.
 
