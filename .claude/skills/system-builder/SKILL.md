@@ -38,7 +38,7 @@ Before building, describe the system the way Lori would to a friend who's about 
 Show a short outline in plain words: the steps the buyer goes through and the build parts. Wait for her OK.
 
 ### 5. Build in parts
-Build one part at a time and show her each part before moving on. When a part needs something from her (formats, examples, links), stop and ask for it **at that point**, not before. Never make up her proven formats or her personal methods.
+Build one part at a time and show her each part before moving on. Show each part as a **play-out**: a short sample conversation between the system and a pretend buyer (for example, her brother Jeff), so she can see exactly what the buyer will experience and correct it. Don't show her the files. When a part needs something from her (formats, examples, links), stop and ask for it **at that point**, not before. Never make up her proven formats or her personal methods.
 
 ### 6. Test it twice
 Run the system as each type of buyer (for example, brand new and already started). Fix what breaks.
