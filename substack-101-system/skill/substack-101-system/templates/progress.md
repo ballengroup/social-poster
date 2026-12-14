@@ -12,10 +12,10 @@
 | ✓ | Step | About how long | Proof |
 |---|---|---|---|
 | [ ] | 0. Get set up | 10 min | |
-| [ ] | 1. Who you write for (the interview) | 45–60 min | |
+| [ ] | 1. Who you write for (getting to know you, plus research) | 60–90 min | |
 | [ ] | 2. Your avatar | 20 min | |
 | [ ] | 3. Your topics | 20 min | |
-| [ ] | 4. Your Substack category | 10 min | |
+| [ ] | 4. Your Substack categories (with proof it can work) | 20 min | |
 | [ ] | 5. Account and profile (name, username, photo, bio) | 20 min | |
 | [ ] | 6. Publication (name, tagline, link, logo, About page) | 30 min | |
 | [ ] | 7. Pricing and payments | 20 min | |
