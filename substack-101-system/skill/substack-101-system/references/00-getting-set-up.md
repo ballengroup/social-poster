@@ -1,6 +1,8 @@
 # Step 0: Getting Set Up
 
-About 10 minutes. The goal is a saved folder, a check for a browser tool, and a warm welcome.
+About 10 minutes. The goal: a warm welcome, a visible check that their setup works, and the right way in.
+
+Before this step, the Start Here guide has them (1) make a folder named `Substack System` and connect it to Claude, and (2) install the Claude in Chrome extension. This step checks both, out loud, so they can see it was done right.
 
 ## 1. Welcome them
 
@@ -12,38 +14,35 @@ Say something close to this, in short lines:
 >
 > I'll walk you through everything, one step at a time. First we figure out who you're writing for. Then we set up your Substack, learn your voice, and build your articles and Notes.
 >
-> You'll always see what's done and what's next.
->
 > What's your first name?
 
 Save their name in `publication.md`.
 
-## 2. Make sure the folder is connected
+## 2. Check their setup, out loud
 
-Check that you can read and write the `Substack System` folder.
+Tell them you're checking, then show each result with a check mark.
 
-- **It works:** say "Your Substack System folder is connected. Everything we do gets saved there." If it's empty, copy in every file from this skill's `templates/` folder.
-- **It doesn't:** walk them through it one step at a time.
-  - **Claude desktop app:** "Make a folder on your computer named Substack System. Then, in this chat, click the **+** button and choose the option to add a folder. Pick your Substack System folder." Ask them to tell you when it's done, then test it by writing `progress.md`.
-  - **Claude Code:** "Open Claude Code inside your Substack System folder." Then copy in the templates.
-- If it still won't connect, help them a little more. If nothing works, say plainly: "We can keep going, but your work won't be saved between chats until the folder is connected. I'll give you each file to save as we go."
+> Let me make sure everything's set up right...
 
-Proof for this step: you wrote `progress.md` and read it back.
+**Check 1: their Substack System folder.** Write `progress.md` and read it back. If the folder is empty, copy in every file from this skill's `templates/` folder.
+- Works: "✅ Your Substack System folder is connected. Everything we do gets saved, so you can stop any time and pick up right where you left off."
+- Doesn't work: help them fix it right now, one small step at a time.
+  - Claude desktop app: "Make a folder on your computer named Substack System. Then, in this chat, click the **+** button, choose the option to add a folder, and pick your Substack System folder." Then test it again.
+  - Claude Code: "Open Claude Code inside your Substack System folder."
 
-## 3. Check for a browser tool
+**Check 2: the Claude in Chrome extension.** Look for the browser tools and open substack.com.
+- Works: "✅ Chrome is connected, so I can open your Substack and fill things in for you. I'll always ask before I change anything."
+- Doesn't work: help them fix it right now (install the extension, sign in to Claude in it, make sure Chrome is open). Then check again.
 
-Look at your available tools for one that can open web pages and click in their browser (for example, Claude in Chrome).
+Only if Chrome truly can't be connected after trying, say plainly: "We can keep going without it. I'll tell you exactly what to click and type, and once Chrome is connected, I'll take over again." Note this in `progress.md`.
 
-- **You have one:** "Good news, I can open your Substack and fill things in for you. I'll always ask before I change anything, and you'll see what I did."
-- **You don't:** "No problem. I'll tell you exactly what to click and type. If you'd like me to do it for you, you can add the Claude in Chrome extension any time, and we'll switch." Give the short how-to only if they ask.
+Write both results in `progress.md`.
 
-Write the result in `progress.md` under **Browser tool**.
+## 3. Choose their path
 
-## 4. Pick their way in
+Ask: "Do you already have a Substack, or are we starting fresh?"
 
-Ask: "Are you brand new to Substack, or do you already have a publication?"
-
-- **Brand new (or just signed up, with nothing published):** Path A. Start `01-who-you-write-for.md`.
-- **Already have one:** Path B. Ask for their Substack link, then start `02-existing-substack.md`.
+- **Already have one:** "Great. What's your Substack link?" Then say: "I'm going to go look at what you already have. Then we'll move forward from there." Open it in Chrome and start `02-existing-substack.md`.
+- **Starting fresh:** "Perfect. We'll start with the most important part: who you're writing for. We'll set up your Substack right after that." Start `01-who-you-write-for.md`.
 
 Write the path in `progress.md`, set **Day 1** to today's date, check off Step 0, and show the progress check-in.

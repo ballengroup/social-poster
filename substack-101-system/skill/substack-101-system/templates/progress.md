@@ -3,7 +3,7 @@
 **Name:**
 **Path:** (A: brand new / B: already have a Substack)
 **Day 1 started on:**
-**Browser tool:** (on / off)
+**Claude in Chrome:** (connected / not yet)
 
 ---
 
