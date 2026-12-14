@@ -60,7 +60,7 @@ Deliver the ZIP for her to sell.
 - Skip what's done: "We see you already have that. On to the next step."
 - After every step, a checklist of what's done and what's next, with time estimates.
 
-**Two ways to do each step.** If a browser tool is connected, Claude does it for them (asking before anything that publishes, sends or charges). If not, Claude tells them exactly what to click and type.
+**The system does it for them.** Claude in Chrome is part of setup, not an extra. Claude opens their account (Substack, YouTube, whatever the platform is) and does the work, asking before anything that publishes, sends or charges. "Tell them what to click and type" is only a backup if Chrome truly can't be connected, never the opening line.
 
 **Plain language.** Short, simple sentences. Never overwhelm.
 
@@ -89,9 +89,20 @@ Every system has:
 
 ## Where buyers run it
 - A Claude Skill (one ZIP) added in Claude under Customize > Skills, with code execution on.
-- Run in the Claude desktop app with their workspace folder connected. A browser extension (Claude in Chrome) is optional for doing steps for them.
+- Run in the Claude desktop app with their workspace folder connected and the Claude in Chrome extension installed. Both are set up in the Start Here guide.
 - It also works in Claude Code.
 - No Claude Code needed for buyers.
+
+## Lori's preferences (learned while building, keep adding)
+
+Update this list every time Lori corrects something, so the next system starts closer to what she likes.
+
+- **Sell the promise, then deliver it.** If the sales pitch says the system does something (like opening their Substack), the system must do it. Never open with what it can't do ("I can't open your Substack").
+- **Show the checks out loud.** At the start, the system tells the buyer it's checking their setup and shows a ✅ for each thing (folder connected, Chrome connected). Buyers like seeing it was done right. If something fails, it helps them fix it right then.
+- **Don't spring things on them.** Anything the system mentions (like "your folder is connected") must have been set up in an earlier step they remember, usually the Start Here guide.
+- **Choose your own adventure.** Branch on where they are ("Do you already have one, or are we starting fresh?"). If they already have something, go look at it first ("I'm going to go look at what you already have, then we'll move forward from there").
+- **Welcome, then name.** Open with the system's name, what we're doing, "you're the creator, I'm your editor," then ask their first name and greet them by it.
+- **Play-outs, not files.** Show Lori every part as a sample conversation with a pretend buyer. She corrects the conversation, not the code.
 
 ## Lori's business context
 Systems sell at about $497, with $297 as the launch and sale price. The goal is a library of systems, so each system should end by pointing to the natural next step, which leaves room for the next one. See the memory note `systems-library-2027`.
