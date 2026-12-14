@@ -57,21 +57,17 @@ Tell them: "Let me go look at Substack and see who's already succeeding with thi
 
 Use Claude in Chrome to look at Substack itself. Use web search for anything else.
 
-### A. Find the right category
-Every publication picks **two categories** in Settings > Basics: a **primary** and a **secondary**.
-- The **primary** category decides which leaderboard (bestseller list) the publication can show up on. It only appears under its primary category.
-- The **secondary** helps Substack's discovery and recommendations but doesn't count for leaderboards.
+### A. Find the right category and subcategory
+The full list of Substack's categories and their subcategories is in `substack-categories.md`, pulled from Substack's own data. Find the category and subcategory that fit this who and these interests best.
 
-The 33 categories (as of November 2026): Art & Illustration, Beauty, Business, Climate & Environment, Comics, Crypto, Culture, Design, Education, Faith & Spirituality, Fashion, Fiction, Film & TV, Finance, Food & Drink, Games, Health & Wellness, Health Politics, History, Home & Garden, Humor, International, Literature, Music, News, Parenting, Philosophy, Science, Sports, Technology, Travel, U.S. Politics, World Politics.
+Before you recommend, check the live list on Substack: open their publication settings in Chrome, go to where they pick their categories, and look. If anything changed, trust the live list. If they don't have a Substack yet, use the reference file and check the live list during setup (Step 3).
 
-Substack adds categories now and then. When the creator's account exists, open Settings > Basics and check the live category list, and update this list in your answer if it changed.
-
-Beside categories, Substack also has "topics" (like Personal Finance, Mindfulness or Makeup). Writers can't pick these. Substack places posts in them on its own, based on what they write and how they tag posts.
+The category decides which bestseller list the publication can show up on, and helps Substack show their work to the right readers.
 
 ### B. Check for proof it can work
 We want proof that people already pay for this. If there are bestsellers in this space, we know it can be done.
 
-1. **Category bestseller list:** open `substack.com/leaderboard/<category>/paid` (for example `substack.com/leaderboard/beauty/paid`). Ranked by yearly paid revenue. Also check the Rising list for that category if it's shown (the fastest-growing by paid subscribers).
+1. **Category bestseller list:** open `substack.com/leaderboard/<slug>/paid` (the slug is in `substack-categories.md`, for example `substack.com/leaderboard/beauty/paid`). Substack shows the top 25 in each category. Look for publications that write for the same who or the same interests. Also look at any other lists on that page, like the fastest-rising ones.
 2. **Search Substack** for the topic and the who (for example "midlife money," "menopause," "women over 50"). Open the top results.
 3. **Look for Bestseller badges** on those publications. A Bestseller badge means at least 100 paid subscribers. Note any subscriber counts shown on their pages.
 4. Write down 3–5 examples: the name, link, what they write about, who it's for, and any proof (badge, leaderboard rank, subscriber count).
@@ -127,7 +123,7 @@ Their main interest becomes **the what**. Save it all in `avatar.md`.
 Read it back to them. Adjust until they say "yes, that's me."
 
 ### 4. Pick the categories
-Recommend a **primary** category (where the proof was strongest) and a **secondary** one. Explain in one line why. Save both in `publication.md`. They'll be set on Substack in Step 3.
+Recommend the category and subcategory where the proof was strongest, and a second choice if Substack asks for one. Explain in one line why. Save them in `publication.md`. They'll be set on Substack in Step 3.
 
 ### 5. What's off topic
 Ask: "What do you love that doesn't belong in this newsletter?" Save it under "Off topic for me" in `avatar.md`. Tell them it's okay: those things can show up now and then as a personal touch, not as the topic.
@@ -141,4 +137,4 @@ This step is done when `avatar.md` has the avatar, the topics, the one-line focu
 
 Then show the progress check-in.
 
-*Sources: category list and leaderboard behavior from Online Writing Club, "Substack Just Dropped 2 New Categories" (Nov 18, 2026) and "Substack Categories Demystified" (May 2025). Bestseller = 100+ paid subscribers, per Substack's badge tiers.*
+*Sources: Substack's own category list and bestseller lists (substack.com). Bestseller = 100+ paid subscribers, per Substack's badge tiers.*
