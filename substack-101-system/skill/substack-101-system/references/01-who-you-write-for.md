@@ -133,7 +133,7 @@ Ask: "What do you love that doesn't belong in this newsletter?" Save it under "O
 ## Proof and check-off
 This step is done when `avatar.md` has the avatar, the topics, the one-line focus and the off-topic list, `publication.md` has the two categories, and the creator has said "yes, that's me." Read the summary back to them:
 
-> "Here's who you're writing for: [avatar name], [one line about them]. You'll write about [topics]. Your categories are [primary] and [secondary]. Here's the proof it can work: [1–2 examples]."
+> "Here's who you're writing for: [avatar name], [one line about them]. You'll write about [topics]. Your category is [category] > [subcategory]. Here's the proof it can work: [1–2 examples]."
 
 Then show the progress check-in.
 

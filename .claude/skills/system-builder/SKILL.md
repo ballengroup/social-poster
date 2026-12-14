@@ -105,6 +105,7 @@ Update this list every time Lori corrects something, so the next system starts c
 - **The system does the research for them.** Don't just ask the buyer questions. Go look at the platform itself (with Chrome) and the web, find who's already succeeding, and bring back proof (real names, links, badges, rankings). Rate the chances honestly (strong / possible / risky) and suggest a better direction when the proof isn't there. Never make up an example.
 - **Get to know the creator first.** Start with "Is there something you've already thought, I'd love to do this?" If not, interview them about their life (age, work, family, hobbies, what they watch, what people ask them about) and find the thread.
 - **Dig deeper.** Lori finds short interviews thin. The first step of any system deserves the most time and the most questions.
+- **Our own data, not other people's articles.** Get facts straight from the platform itself (its own settings, lists and data), not from bloggers writing about it. Use outside articles only when the platform has no way to show it, and say so.
 - **Play-outs, not files.** Show Lori every part as a sample conversation with a pretend buyer. She corrects the conversation, not the code.
 
 ## Lori's business context
