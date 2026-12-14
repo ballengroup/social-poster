@@ -102,6 +102,9 @@ Update this list every time Lori corrects something, so the next system starts c
 - **Don't spring things on them.** Anything the system mentions (like "your folder is connected") must have been set up in an earlier step they remember, usually the Start Here guide.
 - **Choose your own adventure.** Branch on where they are ("Do you already have one, or are we starting fresh?"). If they already have something, go look at it first ("I'm going to go look at what you already have, then we'll move forward from there").
 - **Welcome, then name.** Open with the system's name, what we're doing, "you're the creator, I'm your editor," then ask their first name and greet them by it.
+- **The system does the research for them.** Don't just ask the buyer questions. Go look at the platform itself (with Chrome) and the web, find who's already succeeding, and bring back proof (real names, links, badges, rankings). Rate the chances honestly (strong / possible / risky) and suggest a better direction when the proof isn't there. Never make up an example.
+- **Get to know the creator first.** Start with "Is there something you've already thought, I'd love to do this?" If not, interview them about their life (age, work, family, hobbies, what they watch, what people ask them about) and find the thread.
+- **Dig deeper.** Lori finds short interviews thin. The first step of any system deserves the most time and the most questions.
 - **Play-outs, not files.** Show Lori every part as a sample conversation with a pretend buyer. She corrects the conversation, not the code.
 
 ## Lori's business context
