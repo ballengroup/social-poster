@@ -23,7 +23,9 @@ Find 5–6 candidates, then narrow to the best 3.
 
 **The who must match too.** A model has to write for the same kind of reader as the creator (same gender, age group and life stage where those matter). Never use a model that writes for a different audience, even if the format is good. A man writing for men over 50 doesn't model a newsletter for women in menopause.
 
-If you can't find 3 that match, keep digging (more pages of the bestseller lists, the Rising lists, Substack search, Notes). If there are truly fewer than 3, show the ones you found and say plainly that this space has few proven models. That's useful data too. Never make up a publication.
+If you can't find 3 that match, keep digging (more pages of the bestseller lists, the Rising lists, Substack search, Notes). If there are truly fewer than 3, show the ones you found, say plainly what's different about each, and say that this space has few proven models like them. Then say what that means: the idea is "possible," not "strong," and it may also be their opening (for example, "a regular guy who did it himself, in a space full of coaches and doctors"). Never make up a publication.
+
+To check a Bestseller badge, look at the writer's Substack profile in Chrome: the badge shows next to their name, and their category rank shows if they're on a bestseller list.
 
 ## 2. Study each one
 
