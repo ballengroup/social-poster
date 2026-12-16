@@ -19,7 +19,9 @@ Look for newsletters that:
 
 Find 5–6 candidates, then narrow to the best 3.
 
-If a perfect match doesn't exist, use the closest ones and say what's different (for example, "same format and topic, but she writes for women"). Never make up a publication.
+**The who must match.** A model has to write for the same kind of reader as the creator (same gender, age group and life stage where those matter). Never use a model that writes for a different audience, even if the format is good. A man writing for men over 50 doesn't model a newsletter for women in menopause.
+
+If you can't find 3 that match, keep digging (more pages of the bestseller lists, the Rising lists, Substack search, Notes). If there are truly fewer than 3, show the ones you found and say plainly that this space has few proven models. That's useful data too. Never make up a publication.
 
 ## 2. Study each one
 
