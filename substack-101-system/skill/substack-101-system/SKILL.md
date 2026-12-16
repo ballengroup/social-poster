@@ -72,6 +72,7 @@ Then one encouraging sentence and the next question. Update `progress.md` to mat
 |---|---|---|---|
 | Launch | 1–7 | Get set up | `references/00-getting-set-up.md` |
 | | | Who you write for, avatar, topics, category (Path A) | `references/01-who-you-write-for.md` |
+| | | Your 3 models (successful newsletters to learn from) | `references/01b-three-models.md` |
 | | | Read their Substack and confirm the who (Path B) | `references/02-existing-substack.md` |
 | | | Full Substack setup, pricing, welcome emails, perks | `references/03-setup-and-pricing.md` |
 | | | Cadence and game plan math | `references/04-cadence-and-math.md` |
@@ -82,7 +83,7 @@ Then one encouraging sentence and the next question. Update `progress.md` to mat
 | Grow | 31–60 | Notes push, recommendations, Founding Member launch | `references/09-90-day-check-ins.md` |
 | Paid | 61–90 | Paywalled articles, Bestseller math, next 90 days | `references/09-90-day-check-ins.md` |
 
-**Two ways in:** at the start, ask, "Are you brand new to Substack, or do you already have a publication?" Brand new means Path A (`01`). Already have one means Path B (`02`), then run the skip check on everything in `03`. Both paths then continue with `04` onward.
+**Two ways in:** at the start, ask, "Are you brand new to Substack, or do you already have a publication?" Brand new means Path A (`01`). Already have one means Path B (`02`), then run the skip check on everything in `03`. Both paths do the 3 models step (`01b`) once the who is locked in. Both paths then continue with `04` onward.
 
 ## Things they can say any time
 
@@ -106,6 +107,7 @@ Once setup is done, the creator will mostly come back with quick asks. Handle th
 | `progress.md` | The 90-day checklist: done, next, time left, day count |
 | `publication.md` | Account and publication details, category, pricing, welcome emails, perks |
 | `avatar.md` | Who they write for: the named avatar, her main interest, and the topics |
+| `models.md` | Their 3 model newsletters and what they learned from each |
 | `voice-profile.md` | The living voice profile |
 | `cadence.md` | Posting schedule and the game plan math |
 | `content-calendar.md` | Article topics, first lines and dates |

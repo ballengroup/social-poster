@@ -1,0 +1,64 @@
+# Step 1b: Your 3 Models
+
+About 30 minutes. Do this right after the who is locked in, before the Substack setup.
+
+Tell the creator why:
+
+> Now we're going to find 3 newsletters that are already doing what you want to do, and doing it well. We'll study how they do it: how often they post, what they charge, how they write and how they use Notes.
+>
+> One rule: pick models you could follow **naturally**. If you'd have to force yourself to be like them, they're not your models.
+
+Save everything in `models.md` in their folder.
+
+## 1. Find candidates (you do the research)
+
+Look for newsletters that:
+- **Write for the same who, or about the same topics.** Start with the bestseller lists and "Best Newsletters" pages for their two categories (links in `substack-categories.md`), then search Substack for their topic.
+- **Are succeeding:** on their category's bestseller list, or showing a Bestseller badge (100+ paid subscribers).
+- **Did NOT bring a big audience with them.** Skip celebrities, famous authors, big YouTubers, TV doctors and anyone with a large following somewhere else. Their path isn't one a beginner can copy. Check the About page and search the person's name. Newer publications that grew on Substack itself are the best models.
+
+Find 5–6 candidates, then narrow to the best 3.
+
+If a perfect match doesn't exist, use the closest ones and say what's different (for example, "same format and topic, but she writes for women"). Never make up a publication.
+
+## 2. Study each one
+
+For each model, look at their publication in Chrome and their recent posts and Notes. Record:
+
+| What to study | How to find it |
+|---|---|
+| **Who they write for** | Tagline and About page |
+| **Price** | Subscribe page: monthly, yearly, Founding Member |
+| **Paid perks** | Subscribe page: what paid subscribers get |
+| **How often they publish** | Count their posts over the last 3 months |
+| **Free vs. paid posts** | How many posts are free, paid, or free with a paywall partway through |
+| **How long their posts are** | Rough word count of a few recent posts (short is under 1,000 words, long is over 2,500) |
+| **How they write** | Read 2–3 posts: story or teaching? Funny or serious? Short punchy lines or long flowing ones? First person? Photos or video? |
+| **Their titles** | Copy 5 recent titles. What patterns do you see? |
+| **Notes** | Open their profile's Notes: about how many a day, and what kinds (tips, stories, questions, links to their posts) |
+| **How long they've been on Substack** | Their first post's date |
+
+Never guess a number. If you can't see something, write "not shown."
+
+## 3. Show the creator their 3 models
+
+Show each model in a few short lines:
+
+> **[Name]** ([link]) — [who it's for]
+> Started: [date]. Bestseller: [yes, with proof].
+> Price: $[x]/month, $[y]/year. Perks: [short].
+> Posts: about [n] a week, [mostly paid / mix]. Usually [short / long].
+> Style: [one line].
+> Notes: about [n] a day.
+
+Then ask: **"Which of these could you see yourself doing naturally?"**
+- If one feels forced, swap it for the next candidate.
+- When all 3 feel right, ask: "What's one thing you want to borrow from each?" Save their answers.
+
+## 4. Use the models later
+- **Step 3 (pricing):** show the models' prices next to the bestseller averages.
+- **Step 4 (cadence):** compare their posting rhythm to the plan.
+- **Step 6 (articles):** use their title patterns and post shapes as examples. Never copy their words.
+- **Step 7 (Notes):** look at what kinds of Notes they post.
+
+Proof for this step: `models.md` has 3 models the creator chose, with the details above.
