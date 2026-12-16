@@ -56,13 +56,21 @@ People price low when they don't believe in what they're offering. So start with
 Let them answer. Then show the data.
 
 ### Show the range and the averages
-Give them the real numbers, then let them choose:
+These numbers come straight from Substack: the prices of 2,750 bestselling publications (the top of every category's bestseller list, US dollars, December 2026). Give them the real numbers, then let them choose.
+
+**Monthly**
 - **The floor:** Substack's minimum is $5 a month or $30 a year.
-- **The most common price:** exactly $5 a month (35% of 20,868 paid newsletters counted).
-- **The average (median):** $7 a month.
-- **Where most land:** about $5 to $10 a month. Finance and business topics often charge $10 or more.
-- **Yearly:** usually about 10 times the monthly price, so readers get roughly 2 months free.
-- **Founding Member (optional):** a higher price for superfans. One writer's survey of Substacks found founding tiers from about $150 to $500 a year.
+- **The middle:** the median bestseller charges **$8 a month**.
+- **Where most land:** 71% charge between $5 and $10 a month.
+- **The top tier:** about 1 in 10 (11%) charge $20 a month or more. These usually offer bigger perks with more of the creator's time: live calls or Q&As (24% of them, vs. 16% of those under $10) and courses or workshops (8%, vs. 3%). That price only works when the perks back it up.
+
+**Monthly vs. yearly**
+- **Monthly** is a lower price to start and easy to cancel. **Yearly** costs less per month and keeps the reader for a full year.
+- **What most do:** 63% of bestsellers set the yearly price at about 10 times the monthly price. That's the same as giving readers **2 months free**. The median yearly price is $79.
+- Put it simply: "Yearly is the better deal for your reader, and it keeps them around longer."
+
+**Founding Member (optional)**
+- 79% of bestsellers offer one. It's a higher yearly price for superfans who want to support you. The median is **$225 a year**.
 
 Then ask: "Where in that range feels right for what you're giving your reader?" Help them land on a monthly, yearly and (if they want one) Founding Member price.
 
@@ -141,4 +149,4 @@ Proof: their subscribe page shows the free and paid lists.
 ## When this step is done
 Read back a short summary: account, publication name, link, category, prices, welcome emails and perks. Check off each part in `progress.md` and show the progress check-in.
 
-*Sources: Substack's own settings and email system; Substack's help center ("How do I set up my Stripe account on Substack"); welcome email open rates from Lori Ballen's publication (Substack data, Sept 9 to Dec 7, 2026); pricing from Ghost's count of 20,868 paid newsletters (via PPC Land), Substack's minimum prices, and Thrive with Carrie's survey of founding tiers.*
+*Sources: Substack's own settings and email system; Substack's help center ("How do I set up my Stripe account on Substack"); welcome email open rates from Lori Ballen's publication (Substack data, Sept 9 to Dec 7, 2026); pricing from the plans of 2,750 bestselling Substack publications (Substack's own bestseller lists, December 2026) and Substack's minimum prices.*
