@@ -43,6 +43,9 @@ For each model, look at their publication in Chrome and their recent posts and N
 | **Their titles** | Copy 5 recent titles. What patterns do you see? |
 | **Notes** | Open their profile's Notes: about how many a day, and what kinds (tips, stories, questions, links to their posts) |
 | **How long they've been on Substack** | Their first post's date |
+| **Paid subscribers** | Their Bestseller badge: 100+, 1,000+ or 10,000+ paid. No badge usually means under 100 (some writers hide it). |
+| **Free-to-paid rate** | Paid (from the badge) divided by total subscribers. Say it as "at least X%," because the badge is a minimum. |
+| **How they get subscribers** | Sort their archive by Top. What are their most-liked posts, and were they free or paid? One big free post often brought in most of their readers. Also note how active they are on Notes. |
 
 Never guess a number. If you can't see something, write "not shown."
 
@@ -61,7 +64,16 @@ Then ask: **"Which of these could you see yourself doing naturally?"**
 - If one feels forced, swap it for the next candidate.
 - When all 3 feel right, ask: "What's one thing you want to borrow from each?" Save their answers.
 
-## 4. Use the models later
+## 4. Build their plan from the models
+Put the models side by side, then build the creator's plan from **the system's method** plus what the models show:
+
+- **The method (always):** 1 article a week with a paywall, plus 3 Notes a day. Every Note is an at bat.
+- **From the models:** their price range, their best publishing day, how long their posts are, where they put the paywall, and what kind of post brought in the most readers.
+- **Where to beat them:** if the models post 1 Note a day, 3 a day is the creator's edge.
+
+Show it as a short plan: publishing day, article length, free vs. paid split, price, Notes per day, and the first article idea (modeled on what worked best for the models, never copied). Then ask: **"Does this plan work for you?"** Adjust anything that doesn't fit their life. Save it in `cadence.md`.
+
+## 5. Use the models later
 - **Step 3 (pricing):** show the models' prices next to the bestseller averages.
 - **Step 4 (cadence):** compare their posting rhythm to the plan.
 - **Step 6 (articles):** use their title patterns and post shapes as examples. Never copy their words.
