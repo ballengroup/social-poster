@@ -19,7 +19,9 @@ Look for newsletters that:
 
 Find 5–6 candidates, then narrow to the best 3.
 
-**The who must match.** A model has to write for the same kind of reader as the creator (same gender, age group and life stage where those matter). Never use a model that writes for a different audience, even if the format is good. A man writing for men over 50 doesn't model a newsletter for women in menopause.
+**The models must be like the creator.** Same gender, a similar age and stage of life, and a similar background. If the creator is a regular person sharing their own journey, the models are regular people sharing their own journey: no doctors, dietitians, coaches or other credentialed experts unless the creator has that same credential. Read each model's About page to check who the writer is.
+
+**The who must match too.** A model has to write for the same kind of reader as the creator (same gender, age group and life stage where those matter). Never use a model that writes for a different audience, even if the format is good. A man writing for men over 50 doesn't model a newsletter for women in menopause.
 
 If you can't find 3 that match, keep digging (more pages of the bestseller lists, the Rising lists, Substack search, Notes). If there are truly fewer than 3, show the ones you found and say plainly that this space has few proven models. That's useful data too. Never make up a publication.
 
