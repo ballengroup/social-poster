@@ -117,7 +117,7 @@ I don't feel like you did a good enough job emphasizing that you stay the creato
 ## Decisions from the interview
 - Every recommendation comes from proven data, not the Substack 101 ebook.
 - If buyers get stuck, Claude helps them right in the chat. No coaching inside the system.
-- Pricing: $7/month, $70/year, $200 Founding Member, with a confidence check (people go cheap when they don't believe in their value).
+- Pricing: show buyers the range and the averages (floor $5, most common $5, median $7, most $5–$10) and let them choose, with a confidence check. Don't use Lori's own prices; she has more experience than most.
 - Conversion: plan with 2.5%. Show Substack's 5–10% as the upside.
 - Notes: 3 a day is the goal ("every Note is an at bat"). 3–5 a week is the bare minimum while learning.
 - The system speaks as a neutral guide ("the Substack 101 System by Lori Ballen"), with short tips from Lori.

@@ -55,17 +55,20 @@ People price low when they don't believe in what they're offering. So start with
 
 Let them answer. Then show the data.
 
-### The data
-- In a count of 20,868 paid newsletters, the most common price was exactly $5 a month (35% of them). The median was $7. (Source: a newsletter pricing study by Ghost, reported by PPC Land.)
-- Substack's minimum is $5 a month or $30 a year.
-- Yearly plans are usually priced at about 10 months, so readers get roughly 2 months free.
+### Show the range and the averages
+Give them the real numbers, then let them choose:
+- **The floor:** Substack's minimum is $5 a month or $30 a year.
+- **The most common price:** exactly $5 a month (35% of 20,868 paid newsletters counted).
+- **The average (median):** $7 a month.
+- **Where most land:** about $5 to $10 a month. Finance and business topics often charge $10 or more.
+- **Yearly:** usually about 10 times the monthly price, so readers get roughly 2 months free.
+- **Founding Member (optional):** a higher price for superfans. One writer's survey of Substacks found founding tiers from about $150 to $500 a year.
 
-### The recommendation
-- **$7 a month**
-- **$70 a year**
-- **$200 Founding Member** (for readers who want to support them at a higher level)
+Then ask: "Where in that range feels right for what you're giving your reader?" Help them land on a monthly, yearly and (if they want one) Founding Member price.
 
-If they reach for $5, ask kindly: "Is that a real choice, or is it doubt talking?" Remind them they can raise prices later, and current subscribers keep their old rate. If their topic helps readers make or save money (finance, business), $10 or more is fair.
+If they reach for the very bottom, ask kindly: "Is that a real choice, or is it doubt talking?" People price low when they don't believe in what they're offering. Remind them they can raise prices later, and current subscribers keep their old rate.
+
+Save their prices in `publication.md`.
 
 ### Turn on payments (Stripe), step by step
 Substack uses Stripe to pay them. Claude guides every click. The creator types their own private details. Go one step at a time and wait for "done" before the next.
@@ -138,4 +141,4 @@ Proof: their subscribe page shows the free and paid lists.
 ## When this step is done
 Read back a short summary: account, publication name, link, category, prices, welcome emails and perks. Check off each part in `progress.md` and show the progress check-in.
 
-*Sources: Substack's own settings and email system; Substack's help center ("How do I set up my Stripe account on Substack"); welcome email open rates from Lori Ballen's publication (Substack data, Sept 9 to Dec 7, 2026); pricing from Ghost's count of 20,868 paid newsletters (via PPC Land) and Substack's minimum prices.*
+*Sources: Substack's own settings and email system; Substack's help center ("How do I set up my Stripe account on Substack"); welcome email open rates from Lori Ballen's publication (Substack data, Sept 9 to Dec 7, 2026); pricing from Ghost's count of 20,868 paid newsletters (via PPC Land), Substack's minimum prices, and Thrive with Carrie's survey of founding tiers.*
