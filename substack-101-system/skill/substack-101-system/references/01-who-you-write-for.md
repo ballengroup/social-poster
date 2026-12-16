@@ -25,6 +25,9 @@ Open with:
 
 Still ask a few "get to know you" questions first, so you understand why they're the right person for it (see the list below). Then research.
 
+### If they have too many ideas → narrow it together
+Say: "That's a good problem. Tell me all of them." List them back. Then ask: "Which one could you write about every week for two years without getting bored?" Tell them the others can still show up now and then as a personal touch. Then go to Part 2 with the one they pick.
+
 ### If they don't have an idea yet → interview them
 
 Ask these one at a time. React warmly to each answer, and follow up when something lights them up. You don't need every question. Stop when you have enough to suggest real options.
