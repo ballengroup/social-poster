@@ -120,7 +120,7 @@ Don't ask the creator to guess who their reader is ("How old is your reader?"). 
 Tell them: "Now I'm going to go find out who actually reads about this. Give me a minute."
 
 Research the people who read about their topics:
-1. **The bestsellers in their space** (from Part 2). Read each one's tagline, About page and "who this is for" lines. Who are they writing to? Their age, stage of life, situation.
+1. **Their two Substack categories.** Open the bestseller list and the "Best Newsletters" page for both their main category and their second category (links in `substack-categories.md`). Find the publications that write about their topics. Read each one's tagline, About page and "who this is for" lines. Who are they writing to? Their age, stage of life, situation. Use the subcategory to stay focused (for example, only the Fitness newsletters inside Health & Wellness).
 2. **The readers themselves.** Read the comments on a few top posts from those publications. What do readers say about themselves, what are they struggling with, what do they ask?
 3. **The questions people ask.** Search the web for the topic (forums, Reddit, "people also ask") and note the questions and worries that come up again and again, in the readers' own words.
 4. **Public numbers, when they exist.** If trustworthy data shows who is most interested in this topic (age group, gender, life stage), use it and name the source.
