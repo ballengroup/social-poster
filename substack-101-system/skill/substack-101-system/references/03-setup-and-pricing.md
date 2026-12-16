@@ -41,7 +41,7 @@ Proof: their profile page shows all four.
 2. **Web address.** `name.substack.com`. Match the publication name or their own name. Check it's free.
 3. **Tagline (short description).** One line, built from the one-line focus: who it's for and what they get.
 4. **Logo and cover image.** Ask if they have one. If not, a clean photo of them works to start. Don't let this hold them up.
-5. **Category.** Set the category and subcategory chosen in Step 1. Check the live list while you're there. If Substack offers a second category, use the second choice saved in `publication.md`.
+5. **Categories.** Substack lists each publication in two categories. Set both, as chosen in Step 1: the **main category** (with its subcategory) and the **second category**. Check the live list while you're there.
 6. **About page.** Short and in their voice, with four parts: who I am (a line or two of their story), who this is for, what you'll get and how often, and why I'm the one to write it. Draft it, read it to them, adjust, then save it.
 
 Proof: their publication's home page and About page show the new details.
@@ -67,14 +67,33 @@ Let them answer. Then show the data.
 
 If they reach for $5, ask kindly: "Is that a real choice, or is it doubt talking?" Remind them they can raise prices later, and current subscribers keep their old rate. If their topic helps readers make or save money (finance, business), $10 or more is fair.
 
-### Turn on payments
-Substack uses Stripe to pay them.
-1. Claude opens the payments settings and starts the Stripe connection.
-2. **The creator types their own banking and identity details.** Claude waits.
-3. Claude enters the prices they chose, after a clear yes.
-4. Claude turns on paid subscriptions only after a clear yes.
+### Turn on payments (Stripe), step by step
+Substack uses Stripe to pay them. Claude guides every click. The creator types their own private details. Go one step at a time and wait for "done" before the next.
 
-Proof: their subscribe page shows the prices.
+Explain first, in one breath: "Stripe is the company that moves the money from your readers to your bank. Substack keeps 10%, and Stripe takes a small card fee. You'll set it up once, and you never have to log in to Stripe after that."
+
+**Have these ready** (tell them before starting): your bank account (online banking login, or the routing and account numbers), your phone, your date of birth, your home address and, in the US, your Social Security number (Stripe may ask for the last 4 digits or the full number).
+
+1. **Claude opens the payments page.** In Chrome, go to their publication's Settings, then **Payments** in the left menu. Show them where they are.
+2. **"Click Connect with Stripe."** Stripe opens in a new page. If Chrome is connected, Claude can click this for them after a yes.
+3. **Email and phone.** "Type your email, then the code Stripe texts to your phone." If they already have a Stripe account, they can sign in to it instead.
+4. **Business type.** "Choose **Individual** (or sole proprietor). You don't need a company to get paid on Substack." If they have an LLC, they can choose that and use its details.
+5. **Your details.** "Type your legal name, date of birth, home address and phone. This is how Stripe confirms it's really you." Claude waits and never sees or types these.
+6. **Your business details.** Help them fill these in, and give them the exact words to type:
+   - Website: their Substack link (`name.substack.com`)
+   - Industry: whatever's closest to writing or publishing, if asked
+   - What you sell: "A paid newsletter subscription on Substack about [their topic]."
+   - Statement descriptor (the name on readers' card statements): their publication name, shortened if Stripe asks
+7. **Your bank.** "Link your bank with your online banking login, or type your routing and account numbers." Claude waits.
+8. **Review and submit.** "Check everything, then click Submit (or Agree and submit)." Stripe sends them back to Substack.
+9. **Set the prices.** Back in Substack's payments settings, Claude fills in the monthly, yearly and Founding Member prices they chose, after a clear yes. (Substack's minimums are $5 a month and $30 a year.)
+10. **Turn on payments.** Readers can't see the paid option until the **Enable payments** switch is on. Claude turns it on only after a clear yes.
+
+If Stripe asks for anything else (for example, a photo of their ID), say: "That's normal. Stripe sometimes asks for extra proof. Follow what it asks, and tell me if anything looks confusing."
+
+Important: change prices only in Substack's settings, never in the Stripe dashboard. Substack's help center warns that changing plans in Stripe can cause problems.
+
+Proof: their subscribe page shows the prices and the paid option.
 
 ## Part E: Welcome emails (about 20 minutes)
 
@@ -119,4 +138,4 @@ Proof: their subscribe page shows the free and paid lists.
 ## When this step is done
 Read back a short summary: account, publication name, link, category, prices, welcome emails and perks. Check off each part in `progress.md` and show the progress check-in.
 
-*Sources: Substack's own settings and email system; welcome email open rates from Lori Ballen's publication (Substack data, Sept 9 to Dec 7, 2026); pricing from Ghost's count of 20,868 paid newsletters (via PPC Land) and Substack's minimum prices.*
+*Sources: Substack's own settings and email system; Substack's help center ("How do I set up my Stripe account on Substack"); welcome email open rates from Lori Ballen's publication (Substack data, Sept 9 to Dec 7, 2026); pricing from Ghost's count of 20,868 paid newsletters (via PPC Land) and Substack's minimum prices.*

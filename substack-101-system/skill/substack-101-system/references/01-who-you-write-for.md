@@ -60,8 +60,14 @@ Tell them: "Let me go look at Substack and see who's already succeeding with thi
 
 Use Claude in Chrome to look at Substack itself. Use web search for anything else.
 
-### A. Find the right category and subcategory
-The full list of Substack's categories and their subcategories is in `substack-categories.md`, pulled from Substack's own data. Find the category and subcategory that fit this who and these interests best.
+### A. Find the right two categories
+Substack lists every publication in **two categories**. That's a big help here, because the two categories show the creator what to talk about. Lean in on them.
+
+The full list of Substack's categories and their subcategories is in `substack-categories.md`, pulled from Substack's own data. Pick:
+- a **main category** (and the subcategory inside it) that fits the who and their main interest best, and
+- a **second category** for the crossover interest (for example, Health & Wellness as the main one, and Food & Drink as the second for healthy cooking).
+
+Explain it simply: "Substack lists you in two categories. Your main one says what you mostly write about. Your second one covers the other thing your reader cares about. Together, they tell you what to write about, and what to leave out." Then, once the categories are set, move on to building the who in full (Part 3).
 
 Before you recommend, check the live list on Substack: open their publication settings in Chrome, go to where they pick their categories, and look. If anything changed, trust the live list. If they don't have a Substack yet, use the reference file and check the live list during setup (Step 3).
 
@@ -126,7 +132,7 @@ Their main interest becomes **the what**. Save it all in `avatar.md`.
 Read it back to them. Adjust until they say "yes, that's me."
 
 ### 4. Pick the categories
-Recommend the category and subcategory where the proof was strongest, and a second choice if Substack asks for one. Explain in one line why. Save them in `publication.md`. They'll be set on Substack in Step 3.
+Recommend the main category and subcategory (where the proof was strongest) and the second category (the crossover interest). Explain each in one line. Save both in `publication.md`. They'll be set on Substack in Step 3.
 
 ### 5. What's off topic
 Ask: "What do you love that doesn't belong in this newsletter?" Save it under "Off topic for me" in `avatar.md`. Tell them it's okay: those things can show up now and then as a personal touch, not as the topic.
@@ -136,7 +142,7 @@ Ask: "What do you love that doesn't belong in this newsletter?" Save it under "O
 ## Proof and check-off
 This step is done when `avatar.md` has the avatar, the topics, the one-line focus and the off-topic list, `publication.md` has the two categories, and the creator has said "yes, that's me." Read the summary back to them:
 
-> "Here's who you're writing for: [avatar name], [one line about them]. You'll write about [topics]. Your category is [category] > [subcategory]. Here's the proof it can work: [1–2 examples]."
+> "Here's who you're writing for: [avatar name], [one line about them]. You'll write about [topics]. Your categories are [main category] > [subcategory], and [second category]. Here's the proof it can work: [1–2 examples]."
 
 Then show the progress check-in.
 

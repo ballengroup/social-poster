@@ -12,7 +12,8 @@
 **Tagline (one line):**
 **Substack link (yourname.substack.com):**
 **Logo / header added:** (yes / no)
-**Category:**
+**Main category and subcategory:**
+**Second category:**
 **About page:** (saved below)
 
 ## Pricing
