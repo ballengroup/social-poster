@@ -114,17 +114,33 @@ Ask: "Let's list the topics you could write about over and over again." Help the
 
 Save the topics in `avatar.md`, and the 20 ideas in the parking lot in `content-calendar.md`.
 
-### 2. Build the avatar
-Turn the who into one real person. Ask one at a time:
-- What should we call this person? (Give a real first name, like "Jane.")
-- How old are they, and what stage of life are they in?
-- What do they have in common with you?
-- What's their main interest when it comes to your topics?
-- What's their biggest problem or wish?
-- What keeps them up at night?
-- Where do they already hang out and read?
+### 2. Build the avatar from data (don't quiz the creator)
+Don't ask the creator to guess who their reader is ("How old is your reader?"). They usually don't know, and guessing is how people end up writing for everyone. **You do the research, then show them the avatar.**
 
-Their main interest becomes **the what**. Save it all in `avatar.md`.
+Tell them: "Now I'm going to go find out who actually reads about this. Give me a minute."
+
+Research the people who read about their topics:
+1. **The bestsellers in their space** (from Part 2). Read each one's tagline, About page and "who this is for" lines. Who are they writing to? Their age, stage of life, situation.
+2. **The readers themselves.** Read the comments on a few top posts from those publications. What do readers say about themselves, what are they struggling with, what do they ask?
+3. **The questions people ask.** Search the web for the topic (forums, Reddit, "people also ask") and note the questions and worries that come up again and again, in the readers' own words.
+4. **Public numbers, when they exist.** If trustworthy data shows who is most interested in this topic (age group, gender, life stage), use it and name the source.
+
+Never make up a number or a quote. If the data is thin, say so.
+
+Then build the avatar and **show it to them**:
+- **Name:** pick a real first name that fits (for example, "Mike").
+- **Who they are:** age range, stage of life, situation.
+- **What they have in common with the creator.**
+- **Main interest:** what they most want from this topic. This becomes **the what**.
+- **Biggest problem or wish.**
+- **What keeps them up at night** (in readers' own words, from the research).
+- **Where they already read and hang out.**
+- **Why we think this:** 2–3 short lines of proof (for example, "The top 3 bestsellers in this space all write to men over 50," "The most common question in the comments was...").
+
+Then ask one question: **"Does this sound like your reader?"**
+- **Yes:** save it in `avatar.md`.
+- **Mostly:** ask what's off, fix just that part, and show it again.
+- **No:** ask who they picture instead, then check the research for that person and rebuild.
 
 ### 3. Write the one-line focus
 > "I write about [topics] for [who] who want [outcome]."
