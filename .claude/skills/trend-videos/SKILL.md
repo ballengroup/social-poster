@@ -50,10 +50,14 @@ A trend is a format or sound that MANY creators are copying right now. One creat
 ## 4. Build the video
 - **Format:** 1080x1920, 30 fps, NO audio (she adds the song). Fill the whole screen by cropping. NEVER use black or blurred bars above and below the clip.
 - **Sharpness:** scale with lanczos and add a light unsharp. If there's old burned-in text, blur that spot with a soft-edged mask and cover it with the new text.
-- **Text design (she said the old overlays looked amateur):**
-  - Use native TikTok/Instagram text styles with the TikTok Sans font (`npm pack @fontsource/tiktok-sans`, weight 600). The renderer is `trend_overlay3.py` in the scratchpad; if it's missing, rebuild it: one rounded box per line.
-  - The style is one of three: black text on white boxes, white text on see-through black boxes, or white text with a thin outline. Use the style she picked. If she hasn't picked yet, show her all three on one frame and ask.
-  - Keep text short and inside the safe area: not in the bottom 20% and not under the right-side buttons. On lists, reveal one line at a time.
+- **Text design.** She said the old overlays looked amateur. Copy what the top trend videos actually do. This was researched 2026-12-17 from the Dear Santa (307K views), Gen X "quiet quitting" (9M) and "gifts for myself" (233K) videos:
+  - **Font and color:** plain white text in the app's Classic font. Use TikTok Sans weight 600 (`npm pack @fontsource/tiktok-sans`).
+  - **Effects:** NO box, NO thick black outline, NO all caps, no fancy fonts. Only a soft dark glow behind the letters so it reads on any background.
+  - **Case and alignment:** sentence case with normal punctuation, centered, written like a sentence and wrapped naturally at about 75-80% of the screen width.
+  - **Size:** about 44-52 px on a 1080-wide frame, with tight line spacing (about 1.2).
+  - **Timing:** all text on screen from the first frame and static the whole time. No line-by-line reveals.
+  - **Placement:** in a calm, plain part of the frame, above her head (about 15-33% down), dead center, or lower-middle (about 70-76% down). Keep it off her face, out of the top 14%, out of the bottom quarter, and away from the right-side buttons.
+  - **Renderer:** `trend_overlay4.py` (kept next to this skill); spec = blocks of lines with top fraction and size.
 - **Two files:**
   - a Drive copy under 6.5 MB (two-pass at min(6000, 48000/duration) kbps)
   - a high-quality copy for her (crf 16)
