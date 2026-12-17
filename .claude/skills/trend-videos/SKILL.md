@@ -1,0 +1,94 @@
+---
+name: trend-videos
+description: Lori's trend videos. Find real TikTok/Reels trends (formats many creators are copying), rebuild them from her own clips with on-screen text and no audio, and save every video she likes to Apple Notes with the caption, the video, the song to add and a thumbnail. Use for "make trend videos", "do another", "3 new ones", "put it in my notes", and the daily trend run.
+---
+
+# Trend videos (Lori's clips → trend → Apple Notes)
+
+## How to talk to Lori
+- Use her name.
+- Keep replies to 2 to 4 short, plain sentences. No bullet points, numbered lists or headers in chat.
+- No tech words, and never "folks".
+- Give each post caption in chat under a bold "**Platform, trend:**" label.
+- When she says "keep going" or "do another", finish one and start the next without asking.
+
+## 1. Find a REAL trend
+A trend is a format or sound that MANY creators are copying right now. One creator's viral post is not a trend, however big it is.
+- **Search the roundups.** Run WebSearch (extended) for this week's TikTok/Reels trends and trending sounds, with the date in the query. Use the roundups that come up: YPulse viral list, Later, Ramdam, TIME Marketing, On4t, Tokchart, CreatorDB.
+- **Confirm in vidIQ.** Use `vidiq_instagram_tiktok_outlier_search` (concept, last 21 days, audience women 40-65) and/or `vidiq_tiktok_trending_sound_search`. You need several different creators using the format, or a sound with a high videos-per-day count.
+- **Skip trends that need things she doesn't have:** lip sync, acting, dancing, a partner, kids or new footage.
+- **Same trend twice:** a second joke on the same real trend is fine. Going back to one-off viral posts is not.
+
+## 2. Write the text (her taste)
+- **Punchline:** keep the trend's real punchline structure, short and genuinely funny.
+- **Make the joke on her:** self-deprecating, never braggy about money, stuff or her life.
+- **Facts you may use:**
+  - 55, empty nester, Gen X
+  - recently moved to Newport Beach by the ocean
+  - full-time affiliate marketer and TikTok Shop creator
+  - coaches online business and content creation, and blogs
+  - has cats
+  - travels solo
+  - cruises (Alaska, Caribbean)
+- **No income or results claims.**
+- **Loved:**
+  - "dear santa, I'm a size whatever still fits after the cruise buffet btw"
+  - "Today I ordered gifts for our maid, our cook & our cat sitter. It's me. I ordered gifts for myself."
+- **Hated:**
+  - one-off viral posts, "come with a warning", affirmations
+  - a sad "bad day" cat line
+  - braggy lines
+
+## 3. Pick the clip
+- **Where her clips are:**
+  - Google Drive. File names are her captions. Folders: 1nJLT-z6ji8h67bn1K5R83Dt8nqxyLnWq (2025 to spring 2026) and 16olVgrUlrN_ZHtYWbVlnsrbHGezE_usw (fall 2026).
+  - On her Mac, also her Photos app: export the originals to a work folder.
+  - She can also share clips from her phone's Photos into the Drive folder Daily Trend Videos.
+- **The clip must show what the joke says.** Christmas topics get Christmas footage.
+- **Bright clips only.** Brighten a dim one, or skip it.
+
+## 4. Build the video
+- **Format:** 1080x1920, 30 fps, NO audio (she adds the song). Fill the whole screen by cropping. NEVER use black or blurred bars above and below the clip.
+- **Sharpness:** scale with lanczos and add a light unsharp. If there's old burned-in text, blur that spot with a soft-edged mask and cover it with the new text.
+- **Text design (she said the old overlays looked amateur):**
+  - Use native TikTok/Instagram text styles with the TikTok Sans font (`npm pack @fontsource/tiktok-sans`, weight 600). The renderer is `trend_overlay3.py` in the scratchpad; if it's missing, rebuild it: one rounded box per line.
+  - The style is one of three: black text on white boxes, white text on see-through black boxes, or white text with a thin outline. Use the style she picked. If she hasn't picked yet, show her all three on one frame and ask.
+  - Keep text short and inside the safe area: not in the bottom 20% and not under the right-side buttons. On lists, reveal one line at a time.
+- **Two files:**
+  - a Drive copy under 6.5 MB (two-pass at min(6000, 48000/duration) kbps)
+  - a high-quality copy for her (crf 16)
+- **Thumbnail:** a 1080x1920 JPG cover made from the best frame (her face or the cat clearly visible), with the hook text in her chosen style.
+
+## 5. Deliver
+- Upload the Drive copy and the thumbnail to the Drive folder "Daily Trend Videos" (1COsWtnmfCGnnJXOm0T34kPdL_-yD7qQt).
+- Send her the high-quality video in chat.
+- Then give, in 2 to 4 sentences: the trend, the proof (roundups, creators, views), the song, and where to post. End with the caption under its bold label.
+
+## 6. "Put it in my notes" = APPLE NOTES
+"My notes" means Apple Notes on her Mac and iPhone, never a Google Doc. For every video she likes, make one Apple Note, in a folder called "Trend Videos", titled with the trend name. It holds, in this order:
+1. **Caption**, ready to paste, with hashtags.
+2. **Song to add** on each platform (exact song and artist, and what to search).
+3. **Where to post** (Instagram ballen.lori and/or TikTok @shestarter) and when.
+4. **The video:** attach the MP4, and also link the Drive copy.
+5. **The thumbnail:** attach the JPG.
+6. **The on-screen text**, in case she wants to retype it.
+
+**On her Mac** (Claude Code there), use `osascript`:
+- Create the note with an HTML body (`<h1>`, `<b>`, `<br>`).
+- Add the files with `make new attachment at end of attachments of theNote with data (POSIX file "/path/video.mp4")`, and the same for the thumbnail JPG.
+- If attaching fails, put the thumbnail in the body as an `<img src="data:image/jpeg;base64,...">` and keep the Drive link for the video.
+- Then read the note back to check that it's there.
+
+**In a cloud session** (no Mac attached), Apple Notes can't be reached. Tell her that in one sentence and save the note's contents to the Drive folder so the Mac session can add it later. Don't pretend it was added.
+
+**Also make a Metricool draft** for each liked video:
+- brand Ballen's Buys, blogId 6979512, time zone America/Los_Angeles
+- `draft: true`, `autoPublish: false`, with the caption
+- TikTok needs `tiktokData.title`
+- the media link comes from `vidiq_video_upload` (localFile, then its signed videoUrl)
+- set the cover with `videoCoverMilliseconds` or the thumbnail URL
+
+## Rules
+- Never post or schedule to any social account unless Lori asks. Drafts are fine for "put it in my notes".
+- Never change, move or delete her own Drive files. Only add to the Daily Trend Videos folder.
+- Keep one copy of each note. Update a note in place; don't make duplicates.
