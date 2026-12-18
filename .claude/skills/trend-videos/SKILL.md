@@ -9,8 +9,11 @@ description: Lori's trend videos. Find real TikTok/Reels trends (formats many cr
 - Use her name.
 - Keep replies to 2 to 4 short, plain sentences. No bullet points, numbered lists or headers in chat.
 - No tech words, and never "folks".
-- Give each post caption in chat under a bold "**Platform, trend:**" label.
+- Give each post caption in chat under a bold "**TikTok, trend:**" label.
 - When she says "keep going" or "do another", finish one and start the next without asking.
+
+## TikTok only
+On 2026-12-18 Lori said: "we can make it for TikTok and I can share that video to instagram, don't need to make two." Make each video once, for TikTok: a TikTok sound, a TikTok caption, a TikTok-only Metricool draft. She shares it to Instagram herself. Don't make Instagram versions, captions or song notes.
 
 ## 1. Find a REAL trend
 A trend is a format or sound that MANY creators are copying right now. One creator's viral post is not a trend, however big it is.
@@ -71,8 +74,8 @@ A trend is a format or sound that MANY creators are copying right now. One creat
 ## 6. "Put it in my notes" = APPLE NOTES
 "My notes" means Apple Notes on her Mac and iPhone, never a Google Doc. For every video she likes, make one Apple Note, in a folder called "Trend Videos", titled with the trend name. It holds, in this order:
 1. **Caption**, ready to paste, with hashtags.
-2. **Song to add** on each platform (exact song and artist, and what to search).
-3. **Where to post** (Instagram ballen.lori and/or TikTok @shestarter) and when.
+2. **Song to add** on TikTok (exact sound or song and artist, what to search, and the TikTok sound link).
+3. **Where to post:** TikTok (@shestarter), and when. She shares it to Instagram herself.
 4. **The video:** attach the MP4, and also link the Drive copy.
 5. **The thumbnail:** attach the JPG.
 6. **The on-screen text**, in case she wants to retype it.
@@ -87,6 +90,8 @@ A trend is a format or sound that MANY creators are copying right now. One creat
 
 **Also make a Metricool draft** for each liked video:
 - brand Ballen's Buys, blogId 6979512, time zone America/Los_Angeles
+- TikTok only (`providers: [{"network":"tiktok"}]`). The connector can't pick a TikTok song for a video, so she adds the sound in the TikTok or Metricool app.
+- Metricool can attach Instagram audio to an auto-published Reel (`instagramData.audioConfiguration`), and it works on her account. Use it only if she asks for an Instagram post: the official hit songs are mostly missing, and they show up only as other users' "original sound" uploads.
 - `draft: true`, `autoPublish: false`, with the caption
 - TikTok needs `tiktokData.title`
 - the media link comes from `vidiq_video_upload` (localFile, then its signed videoUrl)
