@@ -11,6 +11,10 @@ description: Lori's trend videos. Find real TikTok/Reels trends (formats many cr
 - No tech words, and never "folks".
 - Give each post caption in chat under a bold "**TikTok, trend:**" label.
 - When she says "keep going" or "do another", finish one and start the next without asking.
+- Show her the finished video. Don't tell her the plan or list options first.
+
+## One video at a time
+On 2026-12-19 Lori said: "stop doing 3 at a time, do 1." Make ONE video per run, the best one you can. Don't send extra versions or options. This replaces her earlier ask for 3 a day.
 
 ## TikTok only
 On 2026-12-18 Lori said: "we can make it for TikTok and I can share that video to instagram, don't need to make two." Make each video once, for TikTok: a TikTok sound, a TikTok caption, a TikTok-only Metricool draft. She shares it to Instagram herself. Don't make Instagram versions, captions or song notes.
@@ -60,6 +64,7 @@ A trend is a format or sound that MANY creators are copying right now. One creat
   - On her Mac, also her Photos app: export the originals to a work folder.
   - She can also share clips from her phone's Photos into the Drive folder Daily Trend Videos.
 - **The clip must show what the joke says.** Christmas topics get Christmas footage.
+- **Never her old house.** On 2026-12-19 she said: "you put me in my old house, i don't live there." For anything set at home (rooms, kitchen, bed, yard, pool, cats at home), use only clips from the fall 2026 folder, filmed after she moved to Newport Beach. Clips from the older folder are fine for travel, cruises and products only.
 - **Bright clips only.** Brighten a dim one, or skip it.
 
 ## 4. Build the video
