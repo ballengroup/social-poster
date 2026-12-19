@@ -15,6 +15,15 @@ description: Lori's trend videos. Find real TikTok/Reels trends (formats many cr
 ## TikTok only
 On 2026-12-18 Lori said: "we can make it for TikTok and I can share that video to instagram, don't need to make two." Make each video once, for TikTok: a TikTok sound, a TikTok caption, a TikTok-only Metricool draft. She shares it to Instagram herself. Don't make Instagram versions, captions or song notes.
 
+## Work-related only
+On 2026-12-19 Lori rejected a batch of cat, lip gloss and empty-nest jokes: "from now on, they must be work related, these get me nowhere." Every video must be about her work:
+- TikTok Shop creator who tests beauty products, gift sets, home and kitchen, and cat products
+- full-time affiliate marketer and blogger
+- working for herself at 55
+- coaching people on building an online business and content creation
+
+Cats, Gen X and age humor are fine as the flavor of a work point, never the whole video. The caption points to her work too: her TikTok Shop showcase, or that she coaches people on building an online business.
+
 ## 1. Find a REAL trend
 A trend is a format or sound that MANY creators are copying right now. One creator's viral post is not a trend, however big it is.
 - **Search the roundups.** Run WebSearch (extended) for this week's TikTok/Reels trends and trending sounds, with the date in the query. Use the roundups that come up: YPulse viral list, Later, Ramdam, TIME Marketing, On4t, Tokchart, CreatorDB.
@@ -23,7 +32,9 @@ A trend is a format or sound that MANY creators are copying right now. One creat
 - **Same trend twice:** a second joke on the same real trend is fine. Going back to one-off viral posts is not.
 
 ## 2. Write the text (her taste)
+- **Work first:** the line has to be about her work (see "Work-related only"). If a trend can't carry a work point, skip it.
 - **Punchline:** keep the trend's real punchline structure, short and genuinely funny.
+- **Short:** about 20 words or less. Long text is hard to read.
 - **Make the joke on her:** self-deprecating, never braggy about money, stuff or her life.
 - **Facts you may use:**
   - 55, empty nester, Gen X
@@ -38,6 +49,7 @@ A trend is a format or sound that MANY creators are copying right now. One creat
   - "dear santa, I'm a size whatever still fits after the cruise buffet btw"
   - "Today I ordered gifts for our maid, our cook & our cat sitter. It's me. I ordered gifts for myself."
 - **Hated:**
+  - videos with no tie to her work (2026-12-19: a lip gloss joke, a cat joke, an empty-nest lights joke)
   - one-off viral posts, "come with a warning", affirmations
   - a sad "bad day" cat line
   - braggy lines
@@ -53,14 +65,15 @@ A trend is a format or sound that MANY creators are copying right now. One creat
 ## 4. Build the video
 - **Format:** 1080x1920, 30 fps, NO audio (she adds the song). Fill the whole screen by cropping. NEVER use black or blurred bars above and below the clip.
 - **Sharpness:** scale with lanczos and add a light unsharp. If there's old burned-in text, blur that spot with a soft-edged mask and cover it with the new text.
-- **Text design.** She said the old overlays looked amateur. Copy what the top trend videos actually do. This was researched 2026-12-17 from the Dear Santa (307K views), Gen X "quiet quitting" (9M) and "gifts for myself" (233K) videos:
-  - **Font and color:** plain white text in the app's Classic font. Use TikTok Sans weight 600 (`npm pack @fontsource/tiktok-sans`).
-  - **Effects:** NO box, NO thick black outline, NO all caps, no fancy fonts. Only a soft dark glow behind the letters so it reads on any background.
-  - **Case and alignment:** sentence case with normal punctuation, centered, written like a sentence and wrapped naturally at about 75-80% of the screen width.
-  - **Size:** about 44-52 px on a 1080-wide frame, with tight line spacing (about 1.2).
+- **Text design.** On 2026-12-19 she said the text "isn't right, needs to be easier to read." The small plain white text from 2026-12-17 (44-52 px, 25-30 words) was too hard to read. Use this instead:
+  - **Few words:** about 20 or less, in 4-5 short lines.
+  - **Font and color:** white TikTok Sans weight 700 (`npm pack @fontsource/tiktok-sans`), about 54-60 px on a 1080-wide frame, line spacing about 1.2.
+  - **Contrast:** a tight soft dark edge around the letters plus a soft shadow, so it reads on bright clips. Check a frame at phone size before sending.
+  - **Still not allowed:** boxes, thick cartoon outlines, all caps, fancy fonts. She called those amateur on 2026-12-16 and 17.
+  - **Case and alignment:** sentence case with normal punctuation, centered, each line no wider than about 80% of the screen.
   - **Timing:** all text on screen from the first frame and static the whole time. No line-by-line reveals.
-  - **Placement:** in a calm, plain part of the frame, above her head (about 15-33% down), dead center, or lower-middle (about 70-76% down). Keep it off her face, out of the top 14%, out of the bottom quarter, and away from the right-side buttons.
-  - **Renderer:** `trend_overlay4.py` (kept next to this skill); spec = blocks of lines with top fraction and size.
+  - **Placement:** in a calm part of the frame, above her head (about 13-33% down), dead center, or lower-middle (ending by about 75% down). Keep it off her face and the cat, out of the bottom quarter, and away from the right-side buttons.
+  - **Renderer:** `trend_overlay6.py` (kept next to this skill). Spec: `{"blocks":[{"lines":["...","..."],"top":0.53,"size":58,"weight":700,"gap":1.2}]}`. Run it as `python3 -I trend_overlay6.py <font files folder> spec.json out.png`.
 - **Two files:**
   - a Drive copy under 6.5 MB (two-pass at min(6000, 48000/duration) kbps)
   - a high-quality copy for her (crf 16)
